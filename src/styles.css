@@ -1,0 +1,693 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Microsoft YaHei', Arial, sans-serif;
+    color: #333;
+    background-color: #f7f7f7;
+}
+
+/* Container for centered layout */
+.page-container {
+    max-width: 1400px;
+    margin: 0 auto;
+    background-color: #fff;
+    box-shadow: 0 0 20px rgba(0,0,0,0.1);
+}
+
+/* Header */
+.header {
+    background-color: #fff;
+    border-bottom: 1px solid #e0e0e0;
+    padding: 15px 0;
+}
+
+.header .container {
+    max-width: 1400px;
+    margin: 0 auto;
+    padding: 0 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.header-left {
+    display: flex;
+    align-items: center;
+}
+
+.university-logo {
+    height: 40px;
+    vertical-align: middle;
+    object-fit: contain;
+}
+
+.lab-name {
+    margin-left: 15px;
+    font-size: 16px;
+    color: #333;
+    vertical-align: middle;
+}
+
+.header-right {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.search-box {
+    position: relative;
+    display: flex;
+}
+
+.search-box input {
+    border-radius: 20px;
+    border: 1px solid #ddd;
+    padding: 8px 40px 8px 15px;
+    font-size: 13px;
+    width: 200px;
+}
+
+.btn-search {
+    position: absolute;
+    right: 5px;
+    top: 50%;
+    transform: translateY(-50%);
+    background: #0066cc;
+    border: none;
+    color: white;
+    cursor: pointer;
+    width: 30px;
+    height: 30px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.btn-language {
+    background-color: #0066cc;
+    color: white;
+    border: none;
+    padding: 8px 20px;
+    border-radius: 20px;
+    cursor: pointer;
+    font-size: 13px;
+    transition: background-color 0.3s;
+}
+
+.btn-language:hover {
+    background-color: #0052a3;
+}
+
+.btn-menu {
+    background: none;
+    border: none;
+    font-size: 24px;
+    color: #333;
+    cursor: pointer;
+    display: none;
+}
+
+/* Navigation Bar */
+.navigation-bar {
+    background-color: #fff;
+    border-bottom: 2px solid #0066cc;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+.navigation-bar .container {
+    max-width: 1400px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+.nav-menu {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.nav-item {
+    position: relative;
+    margin: 0;
+}
+
+.nav-item a {
+    display: block;
+    padding: 15px 25px;
+    color: #333;
+    text-decoration: none;
+    font-size: 15px;
+    transition: all 0.3s;
+    white-space: nowrap;
+}
+
+.nav-item:hover > a,
+.nav-item.active > a {
+    background-color: #0066cc;
+    color: white;
+}
+
+/* Dropdown Menu */
+.dropdown-menu {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    position: absolute;
+    top: 100%;
+    left: 0;
+    background-color: white;
+    min-width: 200px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.15);
+    display: none;
+    z-index: 1001;
+}
+
+.dropdown:hover > .dropdown-menu {
+    display: block;
+}
+
+.dropdown-menu li a {
+    padding: 12px 20px;
+    color: #666;
+    border-bottom: 1px solid #f0f0f0;
+    font-size: 14px;
+    display: block;
+}
+
+.dropdown-menu li:last-child a {
+    border-bottom: none;
+}
+
+.dropdown-menu li a:hover {
+    background-color: #f5f5f5;
+    color: #0066cc;
+    padding-left: 25px;
+}
+
+/* Hero Section - Fixed caption - 修改为 7:3 比例 */
+.hero-section {
+    position: relative;
+    margin-bottom: 40px; /* 添加底部间距 */
+    height: 500px;
+    overflow: hidden;
+}
+
+.hero-content-wrapper {
+    display: flex;
+    height: 100%;
+    position: relative;
+}
+
+.hero-carousel-container {
+    width: 70%;
+    height: 100%;
+    position: relative;
+}
+
+.hero-section .carousel-item {
+    height: 500px;
+}
+
+.hero-section .carousel-item img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.hero-caption-fixed {
+    width: 30%;
+    background: rgba(128, 128, 128, 0.85);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: left;
+    padding: 40px;
+    position: relative;
+}
+
+.caption-content {
+    max-width: 500px;
+}
+
+.caption-icon {
+    background-color: #ff6600;
+    width: 50px;
+    height: 50px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-bottom: 20px;
+    border-radius: 3px;
+}
+
+.caption-icon i {
+    color: white;
+    font-size: 24px;
+}
+
+.hero-caption-fixed h2 {
+    color: white;
+    font-size: 28px;
+    margin-bottom: 20px;
+    font-weight: bold;
+}
+
+.hero-caption-fixed p {
+    color: white;
+    font-size: 14px;
+    line-height: 1.8;
+    margin-bottom: 30px;
+}
+
+.btn-more {
+    display: inline-block;
+    background-color: #ff6600;
+    color: white;
+    padding: 10px 25px;
+    text-decoration: none;
+    border-radius: 3px;
+    font-size: 14px;
+    transition: background-color 0.3s;
+}
+
+.btn-more:hover {
+    background-color: #e55a00;
+    color: white;
+    text-decoration: none;
+}
+
+.carousel-indicators {
+    bottom: 20px;
+    margin-bottom: 0;
+}
+
+.carousel-indicators button {
+    width: 12px;
+    height: 12px;
+    border-radius: 50%;
+    margin: 0 5px;
+}
+
+/* News Bar */
+.news-bar {
+    background-color: #0066cc;
+    color: white;
+    padding: 15px 0;
+}
+
+.news-bar .container {
+    max-width: 1400px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+.news-bar i {
+    font-size: 20px;
+}
+
+.news-text {
+    font-size: 14px;
+}
+
+.news-date {
+    font-size: 14px;
+}
+
+/* Main Content */
+.main-content {
+    padding: 40px 0;
+    background-color: #f7f7f7;
+}
+
+.main-content .container {
+    max-width: 1400px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+.section-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 25px;
+    padding-bottom: 15px;
+    border-bottom: 2px solid #0066cc;
+}
+
+.section-header h3 {
+    font-size: 20px;
+    color: #333;
+    margin: 0;
+    font-weight: bold;
+}
+
+.view-more {
+    color: #ff6600;
+    text-decoration: none;
+    font-size: 14px;
+}
+
+.view-more:hover {
+    color: #e55a00;
+}
+
+/* Team Leader Card - 修改为左右布局 */
+.team-leader-card {
+    background: white;
+    padding: 30px;
+    border-radius: 5px;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+    display: flex;
+    gap: 30px;
+    align-items: flex-start;
+}
+
+.leader-photo-container {
+    flex-shrink: 0;
+    width: 200px;
+}
+
+.leader-photo {
+    width: 100%;
+    height: auto;
+    border-radius: 5px;
+    object-fit: contain;
+    display: block;
+}
+
+.leader-info {
+    flex: 1;
+}
+
+.leader-info h4 {
+    font-size: 18px;
+    color: #333;
+    margin-bottom: 15px;
+    font-weight: bold;
+}
+
+.leader-bio {
+    font-size: 13px;
+    line-height: 1.8;
+    color: #666;
+}
+
+/* Research Results */
+.research-results {
+    background: white;
+    padding: 30px;
+    border-radius: 5px;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+.research-list {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.research-list li {
+    padding: 12px 0;
+    border-bottom: 1px solid #f0f0f0;
+    font-size: 13px;
+    line-height: 1.6;
+    color: #666;
+}
+
+.research-list li:last-child {
+    border-bottom: none;
+}
+
+/* Research Projects */
+.research-projects {
+    background: linear-gradient(135deg, #1e5fa8 0%, #0066cc 100%);
+    padding: 30px;
+    border-radius: 5px;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+.project-list {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.project-list li {
+    padding: 12px 0;
+    border-bottom: 1px solid rgba(255,255,255,0.2);
+    font-size: 13px;
+    color: white;
+}
+
+.project-list li:last-child {
+    border-bottom: none;
+}
+
+/* Team Members - 修改为3人展示，添加导航按钮 */
+.team-members {
+    background: white;
+    padding: 30px;
+    border-radius: 5px;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+    position: relative;
+}
+
+.team-members .section-header {
+    position: relative;
+}
+
+.member-navigation {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.nav-btn {
+    width: 32px;
+    height: 32px;
+    border: none;
+    background-color: #0066cc;
+    color: white;
+    border-radius: 3px;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 18px;
+    transition: background-color 0.3s;
+}
+
+.nav-btn:hover {
+    background-color: #0052a3;
+}
+
+.nav-btn:disabled {
+    background-color: #ccc;
+    cursor: not-allowed;
+}
+
+.members-container {
+    overflow: hidden;
+}
+
+.members-slider {
+    display: flex;
+    transition: transform 0.3s ease;
+}
+
+.member-card {
+    flex: 0 0 33.333%;
+    padding: 10px;
+    box-sizing: border-box;
+}
+
+.member-photo {
+    width: 120px;
+    height: 120px;
+    border-radius: 10px;
+    object-fit: cover;
+    margin: 0 auto 15px;
+    display: block;
+}
+
+.member-name {
+    background-color: #0066cc;
+    color: white;
+    padding: 8px 15px;
+    border-radius: 3px;
+    font-size: 14px;
+    font-weight: bold;
+    text-align: center;
+    margin: 0 auto;
+    max-width: 150px; /* 缩短名称卡片长度 */
+}
+
+/* Footer */
+.footer {
+    background-color: #2c2c2c;
+    color: #999;
+    padding: 30px 0;
+    margin-top: 40px;
+}
+
+.footer .container {
+    max-width: 1400px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+.footer p {
+    margin: 5px 0;
+    font-size: 12px;
+}
+
+.qr-code {
+    width: 100px;
+    height: 100px;
+    object-fit: contain;
+}
+
+/* Mobile Navigation */
+@media (max-width: 992px) {
+    .page-container {
+        box-shadow: none;
+    }
+
+    .university-logo {
+        display: none;
+    }
+
+    .lab-name {
+        margin-left: 0;
+    }
+
+    .header-right .search-box {
+        display: none;
+    }
+
+    .btn-menu {
+        display: block;
+    }
+
+    .navigation-bar {
+        position: static;
+    }
+
+    .nav-menu {
+        flex-direction: column;
+        align-items: stretch;
+        max-height: 0;
+        overflow: hidden;
+        transition: max-height 0.3s ease-out;
+    }
+
+    .nav-menu.active {
+        max-height: 800px;
+    }
+
+    .nav-item {
+        border-bottom: 1px solid #f0f0f0;
+    }
+
+    .nav-item a {
+        padding: 12px 20px;
+    }
+
+    .dropdown-menu {
+        position: static;
+        display: none;
+        box-shadow: none;
+        background-color: #f9f9f9;
+    }
+
+    .dropdown.active .dropdown-menu {
+        display: block;
+    }
+
+    .dropdown-menu li a {
+        padding-left: 40px;
+        font-size: 14px;
+    }
+
+    .hero-section {
+        height: auto;
+    }
+
+    .hero-content-wrapper {
+        flex-direction: column;
+    }
+
+    .hero-carousel-container {
+        width: 100%;
+        height: 300px;
+    }
+
+    .hero-section .carousel-item {
+        height: 300px;
+    }
+
+    .hero-caption-fixed {
+        width: 100%;
+        position: static;
+        background: rgba(0,0,0,0.8);
+        padding: 20px;
+    }
+
+    .hero-caption-fixed h2 {
+        font-size: 22px;
+    }
+
+    .hero-caption-fixed p {
+        font-size: 13px;
+    }
+
+    /* 团队负责人移动端垂直布局 */
+    .team-leader-card {
+        flex-direction: column;
+    }
+
+    .leader-photo-container {
+        width: 100%;
+        max-width: 300px;
+        margin: 0 auto;
+    }
+
+    /* 团队成员在移动端单列显示 */
+    .member-card {
+        flex: 0 0 100%;
+    }
+}
+
+@media (max-width: 768px) {
+    .news-bar .row > div {
+        margin-bottom: 10px;
+    }
+
+    .section-header {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .view-more {
+        margin-top: 10px;
+    }
+
+    .lab-name {
+        font-size: 14px;
+    }
+
+    .member-navigation {
+        margin-top: 10px;
+    }
+}

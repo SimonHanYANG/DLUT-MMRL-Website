@@ -1,0 +1,222 @@
+/* Equipment Page Styles */
+
+.equipment-banner {
+    position: relative;
+    width: 100%;
+    height: 380px;
+    overflow: hidden;
+}
+
+.equipment-banner img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.breadcrumb-overlay {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    background: linear-gradient(to right, rgba(0, 102, 204, 0.9) 0%, rgba(0, 102, 204, 0.7) 100%);
+    padding: 15px 0;
+}
+
+.breadcrumb-content {
+    display: flex;
+    align-items: center;
+    color: white;
+    font-size: 14px;
+}
+
+.breadcrumb-content i {
+    margin-right: 10px;
+    font-size: 16px;
+}
+
+.breadcrumb-content span {
+    margin: 0 8px;
+}
+
+.breadcrumb-content a {
+    color: white;
+    text-decoration: none;
+    transition: opacity 0.3s;
+}
+
+.breadcrumb-content a:hover {
+    opacity: 0.8;
+}
+
+.separator {
+    margin: 0 8px;
+}
+
+/* Equipment Content */
+.equipment-content {
+    padding: 40px 0 60px;
+    background-color: #f7f7f7;
+    min-height: 600px;
+}
+
+.page-title {
+    font-size: 28px;
+    color: #333;
+    margin-bottom: 30px;
+    padding-bottom: 15px;
+    border-bottom: 3px solid #0066cc;
+    font-weight: bold;
+}
+
+/* Equipment Card */
+.equipment-card {
+    background: white;
+    border-radius: 8px;
+    padding: 25px 30px;
+    margin-bottom: 20px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+    transition: all 0.3s ease;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+.equipment-card:hover {
+    box-shadow: 0 4px 16px rgba(0, 102, 204, 0.15);
+    transform: translateY(-2px);
+}
+
+.equipment-icon {
+    flex-shrink: 0;
+    width: 60px;
+    height: 60px;
+    background: linear-gradient(135deg, #0066cc 0%, #0052a3 100%);
+    border-radius: 8px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: white;
+    font-size: 28px;
+}
+
+.equipment-info {
+    flex: 1;
+}
+
+.equipment-name {
+    font-size: 18px;
+    color: #333;
+    font-weight: bold;
+    margin-bottom: 8px;
+}
+
+.equipment-date {
+    font-size: 13px;
+    color: #999;
+    display: flex;
+    align-items: center;
+    gap: 5px;
+}
+
+.equipment-date i {
+    font-size: 12px;
+}
+
+/* Pagination */
+.pagination-container {
+    margin-top: 40px;
+    display: flex;
+    justify-content: center;
+}
+
+.pagination {
+    gap: 5px;
+}
+
+.pagination .page-item {
+    margin: 0;
+}
+
+.pagination .page-link {
+    border: 1px solid #ddd;
+    color: #333;
+    padding: 8px 15px;
+    border-radius: 4px;
+    font-size: 14px;
+    transition: all 0.3s;
+}
+
+.pagination .page-link:hover {
+    background-color: #0066cc;
+    border-color: #0066cc;
+    color: white;
+}
+
+.pagination .page-item.active .page-link {
+    background-color: #0066cc;
+    border-color: #0066cc;
+    color: white;
+    font-weight: bold;
+}
+
+.pagination .page-item.disabled .page-link {
+    background-color: #f5f5f5;
+    border-color: #ddd;
+    color: #999;
+    cursor: not-allowed;
+}
+
+/* Empty State */
+.empty-state {
+    text-align: center;
+    padding: 60px 20px;
+    color: #999;
+}
+
+.empty-state i {
+    font-size: 64px;
+    margin-bottom: 20px;
+    color: #ddd;
+}
+
+.empty-state p {
+    font-size: 16px;
+    margin: 0;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    .equipment-banner {
+        height: 200px;
+    }
+
+    .breadcrumb-content {
+        font-size: 12px;
+    }
+
+    .page-title {
+        font-size: 22px;
+    }
+
+    .equipment-card {
+        padding: 20px;
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .equipment-icon {
+        width: 50px;
+        height: 50px;
+        font-size: 24px;
+    }
+
+    .equipment-name {
+        font-size: 16px;
+    }
+
+    .pagination .page-link {
+        padding: 6px 12px;
+        font-size: 13px;
+    }
+}

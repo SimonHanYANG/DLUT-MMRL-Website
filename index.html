@@ -1,0 +1,286 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>微型医疗机器人实验室 - 大连理工大学</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.1.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <link rel="stylesheet" href="./src/styles.css">
+</head>
+<body>
+    <div class="page-container">
+        <!-- Header -->
+        <header class="header">
+            <div class="container">
+                <div class="header-left">
+                    <img src="./ref/dlut_logo.png" alt="大连理工大学" class="university-logo">
+                    <span class="lab-name" data-zh="微型医疗机器人实验室" data-en="Medical Micro Robot Lab">微型医疗机器人实验室</span>
+                </div>
+                <div class="header-right">
+                    <div class="search-box">
+                        <input type="text" placeholder="请输入查询条件" data-zh-placeholder="请输入查询条件" data-en-placeholder="Enter search query">
+                        <button class="btn-search"><i class="fas fa-search"></i></button>
+                    </div>
+                    <button class="btn-language" onclick="toggleLanguage()">English ▸</button>
+                    <button class="btn-menu" onclick="toggleMobileMenu()">
+                        <i class="fas fa-bars"></i>
+                    </button>
+                </div>
+            </div>
+        </header>
+
+        <!-- Navigation Bar -->
+        <nav class="navigation-bar">
+            <div class="container">
+                <ul class="nav-menu" id="navMenu">
+                    <li class="nav-item active">
+                        <a href="#" data-zh="首页" data-en="Home">首页</a>
+                    </li>
+                    <li class="nav-item dropdown">
+                        <a href="#" class="dropdown-toggle" data-zh="团队概况" data-en="Team Overview">团队概况</a>
+                        <ul class="dropdown-menu">
+                            <li><a href="#" data-zh="团队介绍" data-en="Team Introduction">团队介绍</a></li>
+                            <li><a href="#" data-zh="团队负责人" data-en="Team Leader">团队负责人</a></li>
+                            <li><a href="#" data-zh="团队成员" data-en="Team Members">团队成员</a></li>
+                        </ul>
+                    </li>
+                    <li class="nav-item dropdown">
+                        <a href="#" class="dropdown-toggle" data-zh="研究成果" data-en="Research Results">研究成果</a>
+                        <ul class="dropdown-menu">
+                            <li><a href="#" data-zh="研究方向" data-en="Research Directions">研究方向</a></li>
+                            <li><a href="#" data-zh="论文成果" data-en="Publications">论文成果</a></li>
+                            <li><a href="#" data-zh="专利成果" data-en="Patents">专利成果</a></li>
+                            <li><a href="#" data-zh="著作成果" data-en="Books">著作成果</a></li>
+                        </ul>
+                    </li>
+                    <li class="nav-item">
+                        <a href="projects.html" data-zh="科研项目" data-en="Research Projects">科研项目</a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="awards.html" data-zh="获奖信息" data-en="Awards">获奖信息</a>
+                    </li>
+                    <li class="nav-item dropdown">
+                        <a href="#" class="dropdown-toggle" data-zh="新闻动态" data-en="News">新闻动态</a>
+                        <ul class="dropdown-menu">
+                            <li><a href="#" data-zh="实验室新闻" data-en="Lab News">实验室新闻</a></li>
+                            <li><a href="#" data-zh="学术通知" data-en="Academic Notice">学术通知</a></li>
+                        </ul>
+                    </li>
+                    <li class="nav-item">
+                        <a href="cooperation.html" data-zh="交流合作" data-en="Collaboration">交流合作</a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="equipment.html" data-zh="仪器设备" data-en="Equipment">仪器设备</a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="#" data-zh="更多" data-en="More">更多</a>
+                    </li>
+                </ul>
+            </div>
+        </nav>
+
+        <!-- Hero Section with Fixed Caption -->
+        <section class="hero-section">
+            <div class="hero-content-wrapper">
+                <!-- Carousel -->
+                <div class="hero-carousel-container">
+                    <div id="heroCarousel" class="carousel slide" data-bs-ride="carousel">
+                        <div class="carousel-indicators">
+                            <button type="button" data-bs-target="#heroCarousel" data-bs-slide-to="0" class="active"></button>
+                            <button type="button" data-bs-target="#heroCarousel" data-bs-slide-to="1"></button>
+                            <button type="button" data-bs-target="#heroCarousel" data-bs-slide-to="2"></button>
+                        </div>
+                        <div class="carousel-inner">
+                            <div class="carousel-item active">
+                                <img src="ref/main_pic_slides/1000061094.jpg" alt="机器人图片1">
+                            </div>
+                            <div class="carousel-item">
+                                <img src="ref/main_pic_slides/1000061096.jpg" alt="机器人图片2">
+                            </div>
+                            <div class="carousel-item">
+                                <img src="ref/main_pic_slides/1000061097.jpg" alt="机器人图片3">
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Fixed Caption -->
+                <div class="hero-caption-fixed">
+                    <div class="caption-content">
+                        <div class="caption-icon">
+                            <i class="fas fa-users"></i>
+                        </div>
+                        <h2 data-zh="团队介绍" data-en="Team Introduction">团队介绍</h2>
+                        <p data-zh="微型医疗机器人实验室主要研究基于动力学的建模和控制方法以及基于强化学习的智能决策方法，应用领域包括足式机器人、轮式装备复机械臂等外骨骼智能压力方面联并取得了显著的研究成果。近年来研发的四足机器人、轮式机器人获已经完成系统检定，实验室具备从理论到实践的整体研发能力，积累了丰富的研发经验。同时在研究融合视觉、触觉等多模态信息的深度强化学习控制方法。" 
+                           data-en="The Robotics and Reinforcement Learning Laboratory focuses on dynamics-based modeling and control methods, as well as reinforcement learning-based intelligent decision-making methods. Application areas include legged robots, wheeled equipment, robotic arms, and exoskeletons. The lab has achieved significant research results. In recent years, the developed quadruped robots and wheeled robots have completed system verification. The laboratory has comprehensive R&D capabilities from theory to practice and has accumulated rich R&D experience. We are also researching deep reinforcement learning control methods that integrate multimodal information such as vision and touch.">
+                            微型医疗机器人实验室主要研究基于动力学的建模和控制方法以及基于强化学习的智能决策方法，应用领域包括足式机器人、轮式装备复机械臂等外骨骼智能压力方面联并取得了显著的研究成果。近年来研发的四足机器人、轮式机器人获已经完成系统检定，实验室具备从理论到实践的整体研发能力，积累了丰富的研发经验。同时在研究融合视觉、触觉等多模态信息的深度强化学习控制方法。
+                        </p>
+                        <a href="#" class="btn-more" data-zh="查看更多 ▸" data-en="Learn More ▸">查看更多 ▸</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- News Bar -->
+        <section class="news-bar">
+            <div class="container">
+                <div class="row align-items-center">
+                    <div class="col-md-6 d-flex align-items-center">
+                        <i class="fas fa-bullhorn me-3"></i>
+                        <span class="news-text" data-zh="四足机器人研发成功" data-en="Quadruped Robot Successfully Developed">四足机器人研发成功</span>
+                    </div>
+                    <div class="col-md-6 text-md-end">
+                        <span class="news-date">2024-11-17</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Main Content -->
+        <main class="main-content">
+            <div class="container">
+                <!-- 团队负责人和论文成果 (50%-50%) -->
+                <div class="row mb-4">
+                    <div class="col-lg-6 mb-4">
+                        <div class="section-header">
+                            <h3 data-zh="团队负责人" data-en="Team Leader">团队负责人</h3>
+                            <a href="#" class="view-more" data-zh="查看更多 >" data-en="View More >">查看更多 ></a>
+                        </div>
+                        <div class="team-leader-card">
+                            <div class="leader-photo-container">
+                                <img src="ref/zzr.jpg" alt="团队负责人" class="leader-photo">
+                            </div>
+                            <div class="leader-info">
+                                <h4 data-zh="张焯然" data-en="Zhang Zhuoran">张焯然</h4>
+                                <p class="leader-bio" data-zh="个人简历 博士生导师，国家海外高层次青年人才。2014年获哈尔滨工业大学学士学位，2019年获多伦多大学机械工程博士学位，并留任多伦多大学从事博士后研究（2019-2021）。主要研究方向为医疗机器人、机器人细胞手术，围绕机器人细胞操作技术、机器视觉、机器学习、细胞特性表征、机器人辅助决策等方向进行技术攻关，，侧重机器人与自动化技术在人工辅助生殖和畜牧育种领域的应用和转化。发表SCI论文50余篇，其中第一/通讯作者期刊论文19篇，包括机器人领域IEEE T-RO、T-MECH、T-ASE、RA-L等；生物医学工程领域T-MI、T-BME；临床生殖医学领域F&S。连续三年获美国生殖医学会年度技术成就奖。任期刊IEEE Robotics and Automation Letters副编辑。主持国家自然科学基金青年基金、国家重点研发计划战略性科技创新合作项目等科研项目8项。" data-en="Personal Resume: Doctoral Supervisor, National Overseas High-level Young Talent. Obtained a bachelor's degree from Harbin Institute of Technology in 2014 and a doctorate in Mechanical Engineering from the University of Toronto in 2019. I also conducted postdoctoral research at the University of Toronto from 2019 to 2021. My main research areas include medical robots and robotic cell surgery. I focus on technological breakthroughs in areas such as robotic cell operation technology, machine vision, machine learning, cell characteristic characterization, and robot-assisted decision-making. I particularly emphasize the application and transformation of robots and automation technologies in artificial assisted reproduction and livestock breeding. I have published over 50 SCI papers, including 19 first/ corresponding author journal papers, such as IEEE T-RO, T-MECH, T-ASE, RA-L in the field of robotics; T-MI, T-BME in biomedical engineering; and F&S in clinical reproductive medicine. I have received the annual technical achievement award of the American Society of Reproductive Medicine for three consecutive years. I serve as the deputy editor of the journal IEEE Robotics and Automation Letters. I have been responsible for 8 scientific research projects, including the National Natural Science Foundation of China's Youth Fund and the Strategic Innovation Cooperation Project of the National Key Research and Development Program.">
+                                    个人简历 博士生导师，国家海外高层次青年人才。2014年获哈尔滨工业大学学士学位，2019年获多伦多大学机械工程博士学位，并留任多伦多大学从事博士后研究（2019-2021）。主要研究方向为医疗机器人、机器人细胞手术，围绕机器人细胞操作技术、机器视觉、机器学习、细胞特性表征、机器人辅助决策等方向进行技术攻关，，侧重机器人与自动化技术在人工辅助生殖和畜牧育种领域的应用和转化。发表SCI论文50余篇，其中第一/通讯作者期刊论文19篇，包括机器人领域IEEE T-RO、T-MECH、T-ASE、RA-L等；生物医学工程领域T-MI、T-BME；临床生殖医学领域F&S。连续三年获美国生殖医学会年度技术成就奖。任期刊IEEE Robotics and Automation Letters副编辑。主持国家自然科学基金青年基金、国家重点研发计划战略性科技创新合作项目等科研项目8项。
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="col-lg-6 mb-4">
+                        <div class="section-header">
+                            <h3 data-zh="论文成果" data-en="Research Results">论文成果</h3>
+                            <a href="#" class="view-more" data-zh="查看更多 >" data-en="View More >">查看更多 ></a>
+                        </div>
+                        <div class="research-results">
+                            <ul class="research-list">
+                                <li>[1].Choosing Stiffness and Damping for Optimal Impedance Planning.IEEE Transactions on Robotics</li>
+                                <li>[2].Learning Robust and Agile Legged Locomotion Using Adversarial Motion Priors.IEEE ROBOTICS AND AUTOMATION LETTERS</li>
+                                <li>[3].Learning Complex Motor Skills for Legged Robot Fall Recovery.IEEE Robotics and Automation Letters</li>
+                                <li>[4].A unified model with inertia shaping for highly dynamic jumps of legged robots.Mechatronics</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- 科研项目和团队成员 (30%-70%) -->
+                <div class="row">
+                    <div class="col-lg-4 mb-4">
+                        <div class="section-header">
+                            <h3 data-zh="科研项目" data-en="Research Projects">科研项目</h3>
+                            <a href="#" class="view-more" data-zh="查看更多 >" data-en="View More >">查看更多 ></a>
+                        </div>
+                        <div class="research-projects">
+                            <ul class="project-list">
+                                <li>1.上肢跟踪运动监测与分析方法研究</li>
+                                <li>2.康复下肢外骨骼的智能控制</li>
+                                <li>3.智能穿戴设备研发相关服务</li>
+                                <li>4.串联型履杆康焊机器人入系统动力学建模与稳定性控制</li>
+                                <li>5.基于非线性体优控制的六足机器人高机动灵巧行走</li>
+                            </ul>
+                        </div>
+                    </div>
+                    
+                    <div class="col-lg-8 mb-4">
+                        <div class="team-members">
+                            <div class="section-header">
+                                <h3 data-zh="团队成员" data-en="Team Members">团队成员</h3>
+                                <div class="member-navigation">
+                                    <button class="nav-btn" id="prevMember" onclick="slideMembers(-1)">‹</button>
+                                    <button class="nav-btn" id="nextMember" onclick="slideMembers(1)">›</button>
+                                    <a href="#" class="view-more" data-zh="查看更多 >" data-en="View More >">查看更多 ></a>
+                                </div>
+                            </div>
+                            <div class="members-container">
+                                <div class="members-slider">
+                                    <div class="member-card">
+                                        <img src="ref/zzr.jpg" alt="江傲俊" class="member-photo">
+                                        <div class="member-name">江傲俊</div>
+                                    </div>
+                                    <div class="member-card">
+                                        <img src="ref/zzr.jpg" alt="金瑜飞" class="member-photo">
+                                        <div class="member-name">金瑜飞</div>
+                                    </div>
+                                    <div class="member-card">
+                                        <img src="ref/zzr.jpg" alt="杨涵" class="member-photo">
+                                        <div class="member-name">杨涵</div>
+                                    </div>
+                                    <div class="member-card">
+                                        <img src="ref/zzr.jpg" alt="许瀛彻" class="member-photo">
+                                        <div class="member-name">许瀛彻</div>
+                                    </div>
+                                    <div class="member-card">
+                                        <img src="ref/zzr.jpg" alt="梁志超" class="member-photo">
+                                        <div class="member-name">梁志超</div>
+                                    </div>
+                                    <div class="member-card">
+                                        <img src="ref/zzr.jpg" alt="张端政" class="member-photo">
+                                        <div class="member-name">张端政</div>
+                                    </div>
+                                    <div class="member-card">
+                                        <img src="ref/zzr.jpg" alt="霍俊红" class="member-photo">
+                                        <div class="member-name">霍俊红</div>
+                                    </div>
+                                    <div class="member-card">
+                                        <img src="ref/zzr.jpg" alt="吴昊泽" class="member-photo">
+                                        <div class="member-name">吴昊泽</div>
+                                    </div>
+                                    <div class="member-card">
+                                        <img src="ref/zzr.jpg" alt="孙崇伦" class="member-photo">
+                                        <div class="member-name">孙崇伦</div>
+                                    </div>
+                                    <div class="member-card">
+                                        <img src="ref/zzr.jpg" alt="臧世耀" class="member-photo">
+                                        <div class="member-name">臧世耀</div>
+                                    </div>
+                                    <div class="member-card">
+                                        <img src="ref/zzr.jpg" alt="杜婷婷" class="member-photo">
+                                        <div class="member-name">杜婷婷</div>
+                                    </div>
+                                    <div class="member-card">
+                                        <img src="ref/zzr.jpg" alt="冯浩楠" class="member-photo">
+                                        <div class="member-name">冯浩楠</div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </main>
+
+        <!-- Footer -->
+        <footer class="footer">
+            <div class="container">
+                <div class="row">
+                    <div class="col-md-8">
+                        <p data-zh="辽ICP备05001357号" data-en="Liao ICP No. 05001357">辽ICP备05001357号</p>
+                        <p data-zh="地址：中国辽宁省大连市甘井子区凌工路2号 邮编：116024" data-en="Address: No.2 Linggong Road, Ganjingzi District, Dalian, Liaoning Province, China  Postcode: 116024">地址：中国辽宁省大连市甘井子区凌工路2号 邮编：116024</p>
+                        <p data-zh="版权所有：大连理工大学" data-en="Copyright: Dalian University of Technology">版权所有：大连理工大学</p>
+                        <p data-zh="最后更新时间：2026.1.7" data-en="Visits: 00009258  Last Updated: 2025.12.7">最后更新时间：2026.1.7</p>
+                    </div>
+                    <div class="col-md-4 text-end">
+                        <img src="https://via.placeholder.com/100x100?text=QR+Code" alt="QR Code" class="qr-code">
+                    </div>
+                </div>
+            </div>
+        </footer>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.1.3/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="./src/main.js"></script>
+</body>
+</html>
